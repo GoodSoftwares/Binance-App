@@ -2,13 +2,13 @@
 
 ## Latest
 
-- **Version**: 3.24.1
-- **Date**: 2026-12-17 17:45:26 UTC
-- **SHA256**: `2fad3ec72839746edccde18be17abc7fb147564657f06fb28501d5671a69775f`
+- **Version**: 3.24.2
+- **Date**: 2026-12-21 20:53:19 UTC
+- **SHA256**: `0985c0959b93951f6ebb6841a9edfccda14606debaab7e080e90a82049e54282`
 - **Download**:
-  - Github: [https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.1/app.apk](https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.1/app.apk)
-  - Mirror 1 (gh-proxy): [https://gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.1/app.apk](https://gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.1/app.apk)
-  - Mirror 2 (axisnow): [https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.1/app.apk](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.1/app.apk)
+  - Github: [https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.2/app.apk](https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.2/app.apk)
+  - Mirror 1 (gh-proxy): [https://gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.2/app.apk](https://gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.2/app.apk)
+  - Mirror 2 (axisnow): [https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.2/app.apk](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.2/app.apk)
 
 > [!WARNING]
 > **Always check the SHA256 before installing.**
@@ -19,6 +19,7 @@
 
 | Version | SHA256 | Update Time | Download |
 |---------|--------|-------------|----------|
+| 3.24.2 | `0985c0959b93951f6ebb6841a9edfccda14606debaab7e080e90a82049e54282` | 2026-12-21 20:53:19 UTC | [Github](https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.2/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.2/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.2/app.apk) |
 | 3.24.1 | `2fad3ec72839746edccde18be17abc7fb147564657f06fb28501d5671a69775f` | 2026-12-17 17:45:26 UTC | [Github](https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.1/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.1/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.24.1/app.apk) |
 | 3.23.5 | `49bb7ab1ff6c0f837170933e169454e37b73008babc9b5e169a9a1fbc009986b` | 2026-12-08 01:29:52 UTC | [Github](https://github.com/GoodSoftwares/Binance-App/releases/download/v3.23.5/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.23.5/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.23.5/app.apk) |
 | 3.23.3 | `4c240c058a4da73141fbf18c4c3c8a35fbb0e65fa1931b012e40530443ef3660` | 2026-12-01 01:22:23 UTC | [Github](https://github.com/GoodSoftwares/Binance-App/releases/download/v3.23.3/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.23.3/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Binance-App/releases/download/v3.23.3/app.apk) |
